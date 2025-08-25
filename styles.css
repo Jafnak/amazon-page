@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+.title {
+    font-weight: lighter;
+}
+.news-page{
+    display: flex;
+    border: 2px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    width: 900px;
+   
+}
+.main-img {
+    box-shadow: 0px 2px 5px lightgray;
+    width: 350px;
+    margin-right: 30px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+.breadcrumb{
+    margin-top: 30px;
+    margin-left:20px ;
+    color: #565959;
+}
+a{
+    color: #007185;
+}
+.checked {
+  color: orange;
+}
+.bold-text{
+    font-weight: bold;
+}
+p{
+    margin-right: 20px;
+}
